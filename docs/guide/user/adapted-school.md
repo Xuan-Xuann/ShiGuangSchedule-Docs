@@ -5,7 +5,7 @@ createTime: 2026/03/04 20:21:35
 
 > 适配脚本仓库：[XingHeYuZhuan/shiguang_warehouse](https://github.com/XingHeYuZhuan/shiguang_warehouse)
 >
-> 本页面由脚本自动同步，最后更新于：`2026/12/06 12:46:23`
+> 本页面由脚本自动同步，最后更新于：`2026/12/07 13:05:03`
 
 ## <Icon name="entypo:tools" /> 通用工具与教务
 
@@ -46,7 +46,7 @@ createTime: 2026/03/04 20:21:35
 - [重庆电子科技职业大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQUET/adapters.yaml)
 - [重庆工程学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQIE/adapters.yaml)
 - [重庆工商职业学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQTBI/adapters.yaml)
-- [重庆航天职业技术学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQEPC/adapters.yaml)
+- [重庆航天职业技术学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQHT/adapters.yaml)
 - [重庆化工职业学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQCIVC/adapters.yaml)
 - [重庆交通大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQJTU/adapters.yaml)
 - [重庆科技大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CQUST/adapters.yaml)
@@ -227,7 +227,6 @@ createTime: 2026/03/04 20:21:35
 ### S
 - [三明学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SMXY/adapters.yaml)
 - [三峡大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CTGU/adapters.yaml)
-- [山东财经大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDUFE/adapters.yaml)
 - [山东财经大学燕山学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YSSDUFE/adapters.yaml)
 - [山东华宇工学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/HUAYU/adapters.yaml)
 - [山东交通学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDJTU/adapters.yaml)
@@ -251,6 +250,7 @@ createTime: 2026/03/04 20:21:35
 - [苏州大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SUDA/adapters.yaml)
 - [宿州学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/AHSZU/adapters.yaml)
 - [绥化学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SHXY/adapters.yaml)
+- [��东财经大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDUFE/adapters.yaml)
 ### T
 - [塔里木大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/TARU/adapters.yaml)
 - [泰山学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/TSU/adapters.yaml)
@@ -294,6 +294,7 @@ createTime: 2026/03/04 20:21:35
 ### Y
 - [燕山大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YSU/adapters.yaml)
 - [扬州大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YZU/adapters.yaml)
+- [扬州职业技术大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YZPC/adapters.yaml)
 - [伊犁师范大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YLNU/adapters.yaml)
 - [宜宾学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YIBINU/adapters.yaml)
 - [云南财经大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YNUFE/adapters.yaml)
@@ -305,8 +306,8 @@ createTime: 2026/03/04 20:21:35
 - [浙江工业大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZJUT/adapters.yaml)
 - [浙江科技大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZUST/adapters.yaml)
 - [浙江树人学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZJSRU/adapters.yaml)
+- [浙江万里学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZWU/adapters.yaml)
 - [浙江中医药大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZCMU/adapters.yaml)
-- [浙���万里学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZWU/adapters.yaml)
 - [郑州大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZZU/adapters.yaml)
 - [郑州航空工业管理学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZUA/adapters.yaml)
 - [郑州汽车工程职业学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/ZZVCAE/adapters.yaml)
