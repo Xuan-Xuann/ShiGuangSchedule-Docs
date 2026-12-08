@@ -5,7 +5,7 @@ createTime: 2026/03/04 20:21:35
 
 > 适配脚本仓库：[XingHeYuZhuan/shiguang_warehouse](https://github.com/XingHeYuZhuan/shiguang_warehouse)
 >
-> 本页面由脚本自动同步，最后更新于：`2026/12/07 13:05:03`
+> 本页面由脚本自动同步，最后更新于：`2026/12/08 16:57:26`
 
 ## <Icon name="entypo:tools" /> 通用工具与教务
 
@@ -227,6 +227,7 @@ createTime: 2026/03/04 20:21:35
 ### S
 - [三明学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SMXY/adapters.yaml)
 - [三峡大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/CTGU/adapters.yaml)
+- [山东财经大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDUFE/adapters.yaml)
 - [山东财经大学燕山学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/YSSDUFE/adapters.yaml)
 - [山东华宇工学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/HUAYU/adapters.yaml)
 - [山东交通学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDJTU/adapters.yaml)
@@ -250,7 +251,6 @@ createTime: 2026/03/04 20:21:35
 - [苏州大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SUDA/adapters.yaml)
 - [宿州学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/AHSZU/adapters.yaml)
 - [绥化学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SHXY/adapters.yaml)
-- [��东财经大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/SDUFE/adapters.yaml)
 ### T
 - [塔里木大学](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/TARU/adapters.yaml)
 - [泰山学院](https://github.com/XingHeYuZhuan/shiguang_warehouse/tree/main/resources/TSU/adapters.yaml)
